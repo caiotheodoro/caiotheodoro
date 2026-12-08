@@ -1,6 +1,5 @@
 <!-- Rendered by the site at build time from Notion: https://github.com/caiotheodoro/cv (src/lib/readme-svg.ts). Edit content there, not here.
-     Each block is a dark and a light image. GitHub hides the link whose href ends in #gh-<other>-mode-only, so only the reader's theme shows. The <source> swaps in a 400px render on phones.
-     The last block, the repository marks, is drawn from files in that repo (src/assets/readme-marks), not from Notion. -->
+     Each block is a dark and a light image. GitHub hides the link whose href ends in #gh-<other>-mode-only, so only the reader's theme shows. The <source> swaps in a 400px render on phones. -->
 [caio.theodoro.dev](https://caio.theodoro.dev) · [hugging face](https://huggingface.co/caiotheodoro) · [linkedin](https://www.linkedin.com/in/caiotheodoro1/)
 
 <a href="https://caio.theodoro.dev/readme/go/chip#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="https://caio.theodoro.dev/api/readme-chip?theme=dark&amp;size=narrow"><img alt="Synced from Notion; how many days since the last sync." src="https://caio.theodoro.dev/api/readme-chip?theme=dark"></picture></a>
@@ -13,5 +12,3 @@
 <a href="https://caio.theodoro.dev/readme/go/post-2#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="https://caio.theodoro.dev/readme/post-2-light-narrow.svg"><img alt="Recent writing, second post" src="https://caio.theodoro.dev/readme/post-2-light.svg"></picture></a>
 <a href="https://caio.theodoro.dev/readme/go/post-3#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="https://caio.theodoro.dev/readme/post-3-dark-narrow.svg"><img alt="Recent writing, third post" src="https://caio.theodoro.dev/readme/post-3-dark.svg"></picture></a>
 <a href="https://caio.theodoro.dev/readme/go/post-3#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="https://caio.theodoro.dev/readme/post-3-light-narrow.svg"><img alt="Recent writing, third post" src="https://caio.theodoro.dev/readme/post-3-light.svg"></picture></a>
-<a href="https://caio.theodoro.dev/readme/go/marks#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="https://caio.theodoro.dev/readme/marks-dark-narrow.svg"><img alt="Marks of 24 open-source repositories." src="https://caio.theodoro.dev/readme/marks-dark.svg"></picture></a>
-<a href="https://caio.theodoro.dev/readme/go/marks#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="https://caio.theodoro.dev/readme/marks-light-narrow.svg"><img alt="Marks of 24 open-source repositories." src="https://caio.theodoro.dev/readme/marks-light.svg"></picture></a>
